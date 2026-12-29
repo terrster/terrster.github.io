@@ -291,7 +291,7 @@ const BUSCO_CHAMBA = false; // true muestra que buscas vacante. Tu trabajo actua
     salida.scrollTop = salida.scrollHeight;
   }
   $('terminal').addEventListener('submit', (e) => { e.preventDefault(); ejecutar($('comando').value); $('comando').value = ''; });
-  for (const c of ['experiencia', 'proyecto', 'stack', 'contacto', 'canguro']) {
+  for (const c of ['experiencia', 'proyectos', 'stack', 'contacto', 'canguro']) {
     const b = document.createElement('button');
     b.type = 'button'; b.textContent = c; b.addEventListener('click', () => ejecutar(c)); $('atajos').append(b);
   }
