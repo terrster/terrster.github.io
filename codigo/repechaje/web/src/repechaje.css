@@ -1,0 +1,39 @@
+/* Repechaje, hecho por JHON. Valores exactos de la guía. */
+:root {
+  --tinta: #1B2036;  --tinta-suave: #565D78;  --mesa: #EEF1F7;  --papel: #FFFFFF;  --linea: #D3D9E6;
+  --accion: #1F43C8; /* solo botones, enlaces y foco */
+  --punto: #33B33A;  /* solo en el símbolo */
+
+  --aprobado: #1C7432;   --aprobado-fondo: #DDF2E2;
+  --pendiente: #7D5200;  --pendiente-fondo: #FFEDBD;
+  --rechazado: #B3261E;  --rechazado-fondo: #FBE1DF;
+  --neutro: #1B2036;     --neutro-fondo: #E1E6F1;
+
+  --radio-estampa: 18px; --radio-panel: 16px; --radio-control: 10px;
+  --sombra-estampa: 0 2px 5px rgb(27 32 54 / .28); /* solo estampas */
+
+  --titulo: "Bagel Fat One", system-ui, sans-serif; /* solo nombre y cierre */
+  --texto: "Poppins", system-ui, sans-serif;
+  --cifra: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Tipos: solo en etiquetas chicas, con texto en --tinta */
+  --tipo-fuego: #F6A15E;
+  --tipo-agua: #8CC1F5;
+  --tipo-planta: #A2D585;
+  --tipo-electrico: #F7D862;
+  --tipo-fantasma: #BDAEE8;
+  --tipo-roca: #CFC09A;
+  --tipo-normal: #D5D2C4;
+  --tipo-hielo: #ABE3E6;
+  --tipo-lucha: #EBA08F;
+  --tipo-veneno: #D3A3DD;
+  --tipo-tierra: #E3C48A;
+  --tipo-volador: #B9C9F5;
+  --tipo-psiquico: #F9AFC6;
+  --tipo-bicho: #C9D66B;
+  --tipo-dragon: #A9B4F2;
+  --tipo-siniestro: #B5AAA3;
+  --tipo-acero: #C0CBD6;
+  --tipo-hada: #F7C3E4;
+}
+:focus-visible { outline: 3px solid var(--accion); outline-offset: 3px; }

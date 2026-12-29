@@ -1,0 +1,8 @@
+{
+  "name": "@salta/compartido",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": "./alcance.js",
+  "scripts": { "test": "node --test" }
+}

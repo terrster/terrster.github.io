@@ -1,0 +1,16 @@
+{
+  "name": "repechaje",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": ["compartido", "api", "web"],
+  "scripts": {
+    "dev": "concurrently -n api,web -c green,blue \"npm run dev -w api\" \"npm run dev -w web\"",
+    "build": "npm run build -w web",
+    "start": "npm start -w api",
+    "test": "npm test -w compartido && npm test -w api",
+    "pokedex": "node api/src/actualizar-pokedex.js"
+  },
+  "devDependencies": { "concurrently": "^9.0.0" },
+  "engines": { "node": ">=22.9" }
+}

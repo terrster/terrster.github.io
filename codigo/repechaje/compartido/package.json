@@ -1,0 +1,8 @@
+{
+  "name": "@repechaje/compartido",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./index.js", "./pokedex.json": "./pokedex.json" },
+  "scripts": { "test": "node --test" }
+}
